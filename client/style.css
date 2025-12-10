@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  
+  body {
+    background: #0f172a;
+    color: #e5e7eb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+  
+  .app {
+    width: 100%;
+    max-width: 700px;
+    background: #020617;
+    border-radius: 12px;
+    padding: 1.8rem 1.6rem 1.2rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  }
+  
+  header {
+    text-align: center;
+    margin-bottom: 1.4rem;
+  }
+  
+  header h1 {
+    font-size: 1.9rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  .subtitle {
+    font-size: 0.9rem;
+    color: #9ca3af;
+  }
+  
+  .poll h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .vote-btn {
+    padding: 0.7rem 1rem;
+    border: none;
+    border-radius: 999px;
+    background: #1d4ed8;
+    color: #f9fafb;
+    cursor: pointer;
+    text-align: left;
+    font-size: 0.95rem;
+    transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.1s ease;
+  }
+  
+  .vote-btn:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.4);
+  }
+  
+  .vote-btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+  
+  .results {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .result-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  
+  .result-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #9ca3af;
+  }
+  
+  .result-bar-bg {
+    background: #0b1120;
+    border-radius: 999px;
+    overflow: hidden;
+    height: 14px;
+  }
+  
+  .result-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    transition: width 0.25s ease;
+  }
+  
+  .total-votes {
+    font-size: 0.85rem;
+    color: #9ca3af;
+  }
+  
+  footer {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: #6b7280;
+  }
+  

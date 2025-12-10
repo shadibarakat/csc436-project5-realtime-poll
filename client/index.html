@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Real-time Poll - CSC 436</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Real-time Poll</h1>
+      <p class="subtitle">Live voting with Socket.io</p>
+    </header>
+
+    <main>
+      <section class="poll">
+        <h2 id="question">Loading poll...</h2>
+
+        <div id="options" class="options">
+          <!-- Buttons injected here by script.js -->
+        </div>
+
+        <div id="results" class="results">
+          <!-- Results injected here -->
+        </div>
+
+        <p id="totalVotes" class="total-votes"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>CSC 436 - Project 5 • Real-time Communication with Socket.io</p>
+    </footer>
+  </div>
+
+  <!-- Socket.io client script provided by the server -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
